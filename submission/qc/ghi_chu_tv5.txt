@@ -1,0 +1,30 @@
+BÀN GIAO TV5 · DAY 21 DMS · NHÓM g01
+
+Tệp này ghi lại phần kiểm tra chất lượng của TV5. README.md và report.md trong submission đã được hoàn thiện. TV1 kiểm tra bộ cuối, gắn tag và nộp theo SUBMISSION.md của repo. Phiếu và nhật ký được điền dưới mã TV5 với bằng chứng thu được khi đối chiếu.
+
+Phạm vi kết luận QC
+Release chỉ áp dụng cho phạm vi bài lab và mẫu đã xét. Nhãn After ngoài các phép kiểm quy tắc, đối chiếu và mẫu xem trực tiếp được chấp nhận theo giả định người dùng yêu cầu rằng các thành viên đã gán đúng. Chấp nhận bộ After làm tham chiếu cho phạm vi này. Số liệu đồng thuận c1 đo mức khớp giữa TV1 và TV4. Bộ gói đề không có gold để chấm độ chính xác toàn bộ nhãn.
+
+Ba mẫu số dùng ở cả Before và After
+- 1.432 frame nhìn thấy tài xế trên 3 clip. 8 frame outside của c2 được kiểm xử lý outside và nằm ngoài mẫu số state. Before có 472 frame c2 dùng driver_id khác drv-g01. Các cảnh báo unknown chồng lên những frame này và được đếm một lần ở tầng frame.
+- 600 vị trí điểm kỳ vọng trên 12 ảnh × 50. Before có 200 vị trí điểm nằm trong 4 ảnh c2 có nhóm face box/skeleton không hợp lệ và 8 điểm ở cụm mắt ảnh c3 frame 170 được chuyển từ ước lượng sang outside vì tay che hết. Đây là số vị trí không đạt về cấu trúc hoặc visibility.
+- 4 ứng viên sự kiện trong hai lượt, gồm 2 đoạn mắt nhắm, 1 đoạn ngáp và đoạn phone c2 29 frame dùng để kiểm quyết định ngưỡng. Ứng viên phone được loại đúng ở After. Đoạn mắt nhắm pending ở c1 frame 468–479 nằm ngoài mẫu số sự kiện.
+
+Kết quả Before → After
+- State 472/1.432 → 0/1.432.
+- Landmark 208/600 → 0/600.
+- Sự kiện 1/4 → 0/4.
+- Công cụ QC trả Rework (batch) → Release trong phạm vi trên.
+- Checker Before có 5 lỗi quy tắc và 14 mục cần review. After có 0 lỗi và 1 mục review đã chấp nhận pending vì mắt nhắm tới frame cuối. Bằng chứng trong review_log.csv.
+- Overlap c1 khớp 480/480 frame, 150/150 điểm trong dung sai và F1 = 1,00 trên 2 sự kiện đủ điều kiện.
+
+Chạy lại từ gốc repo sau khi giải nén thư mục submission
+python -m dms_lab normalize --input submission/exports/before --manifest submission/manifest --out work/replay-before
+python -m dms_lab check --input work/replay-before --out reports/replay-before
+python -m dms_lab normalize --input submission/exports/after --manifest submission/manifest --out work/replay-after
+python -m dms_lab check --input work/replay-after --out reports/replay-after
+python -m dms_lab normalize --input submission/exports/overlap --manifest submission/manifest --out work/replay-overlap
+python -m dms_lab compare --ref work/replay-after --pred work/replay-overlap --intersect --out qc/agreement.json
+python -m dms_lab qc --input submission/qc/qc_input_after.yaml --before submission/qc/qc_input_before.yaml --out qc/qc_summary.json
+
+Giữ submission/manifest/assignments.csv vì một số ZIP là bản xuất cấp Job. Gói chỉ chứa nhãn và dữ liệu QC. Ảnh, video và tệp cấu hình tài khoản ở lại trên máy.

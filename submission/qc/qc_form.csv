@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,frame 0–479,pass,,states.csv và check After: giá trị enum và cấu trúc state hợp lệ.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A2,g01-c1,frame 0–479,pass,,"Xem video frame 467, 468, 479: mở, nhắm, nhắm. Đối chiếu states.csv và đồng thuận TV1–TV4. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A3,g01-c1,frame 0–479,pass,,states.csv và review_reason trong After. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A4,g01-c1,frame 0–479,pass,,clips.csv ghi modality=synthetic_rgb.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A5,g01-c1,frame 0–479,pass,,states.csv và check After: mục cần review có lý do; xử lý pending cuối c1 theo video.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A6,g01-c1,"3 ảnh, 150 điểm",pass,,"XML After: một face box, 7 skeleton cùng group và 50 ID đúng cụm trên mỗi ảnh.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A7,g01-c1,"3 ảnh, 150 điểm",pass,,agreement.json: 150/150 điểm trên 3 ảnh khớp trạng thái và dung sai tọa độ.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A8,g01-c1,frame 0–479,pass,,clips.csv ghi permission_ref=perm-synth-0001; driver và face_uid đối chiếu từ XML/CSV After.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B1,g01-c1,frame 0–479,pass,,"events.csv: eyes_closed 18–33, eyes_closed 278–293. Các biên nằm trong clip.",TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B2,g01-c1,frame 0–479,pass,EVENT_DURATION-af1e991e14,"events.csv: eyes_closed 18–33, eyes_closed 278–293. Dùng ngưỡng 16/30 frame ở 30 fps; pending c1 xử lý riêng.",TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B3,g01-c1,frame 0–479,pass,,"events.csv đối chiếu states.csv: eyes_closed 18–33, eyes_closed 278–293. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.",TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B4,g01-c1,frame 0–479,pass,,events.csv đối chiếu với check After và mẫu ứng viên trước/sau. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B5,g01-c1,frame 0–479,pass,,Check After không báo chồng lấn cùng loại; ZIP và XML After đã kiểm.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B6,g01-c1,frame 0–479,pass,EVENT_DURATION-af1e991e14,"events.csv và states.csv kiểm unknown, outside, partial. Video c1 xác nhận đoạn 468–479 bị cắt.",TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B7,g01-c1,frame 0–479,pass,,"Đối chiếu events.csv, ZIP After và manifest; cùng guideline dms-lab-v1.1.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A6,g01-c1r,"1 ảnh, 50 điểm",pass,,"XML After: một face box, 7 skeleton cùng group và 50 ID đúng cụm trên mỗi ảnh.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A7,g01-c1r,"1 ảnh, 50 điểm",pass,,landmarks.csv và check After: kiểm tọa độ/cấu trúc. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A8,g01-c1r,"1 ảnh, 50 điểm",pass,,clips.csv ghi permission_ref=lapa-licence-teaching; driver và face_uid đối chiếu từ XML/CSV After.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A1,g01-c2,frame 0–479,pass,,states.csv và check After: giá trị enum và cấu trúc state hợp lệ.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A2,g01-c2,frame 0–479,pass,,states.csv và check After: kiểm tính nhất quán nhãn mắt. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A3,g01-c2,frame 0–479,pass,,states.csv và review_reason trong After. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A4,g01-c2,frame 0–479,pass,,clips.csv ghi modality=simulated_gray.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A5,g01-c2,frame 0–479,pass,,states.csv và check After: mục cần review có lý do; xử lý pending cuối c1 theo video.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A6,g01-c2,"3 ảnh, 150 điểm",pass,,"XML After: một face box, 7 skeleton cùng group và 50 ID đúng cụm trên mỗi ảnh.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A7,g01-c2,"3 ảnh, 150 điểm",pass,,landmarks.csv và check After: kiểm tọa độ/cấu trúc. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A8,g01-c2,frame 0–479,pass,,clips.csv ghi permission_ref=perm-synth-0001; driver và face_uid đối chiếu từ XML/CSV After.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B1,g01-c2,frame 0–479,pass,,events.csv: không có đoạn đủ ngưỡng. Các biên nằm trong clip.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B2,g01-c2,frame 0–479,pass,,events.csv: không có đoạn đủ ngưỡng. Dùng ngưỡng 16/30 frame ở 30 fps; pending c1 xử lý riêng.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B3,g01-c2,frame 0–479,pass,,events.csv đối chiếu states.csv: không có đoạn đủ ngưỡng. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B4,g01-c2,frame 0–479,pass,,events.csv đối chiếu với check After và mẫu ứng viên trước/sau. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B5,g01-c2,frame 0–479,pass,,Check After không báo chồng lấn cùng loại; ZIP và XML After đã kiểm.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B6,g01-c2,frame 0–479,pass,,"events.csv và states.csv kiểm unknown, outside, partial. Video c1 xác nhận đoạn 468–479 bị cắt.",TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B7,g01-c2,frame 0–479,pass,,"Đối chiếu events.csv, ZIP After và manifest; cùng guideline dms-lab-v1.1.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A6,g01-c2r,"1 ảnh, 50 điểm",pass,,"XML After: một face box, 7 skeleton cùng group và 50 ID đúng cụm trên mỗi ảnh.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A7,g01-c2r,"1 ảnh, 50 điểm",pass,,landmarks.csv và check After: kiểm tọa độ/cấu trúc. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A8,g01-c2r,"1 ảnh, 50 điểm",pass,,clips.csv ghi permission_ref=lapa-licence-teaching; driver và face_uid đối chiếu từ XML/CSV After.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A1,g01-c3,frame 0–479,pass,,states.csv và check After: giá trị enum và cấu trúc state hợp lệ.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A2,g01-c3,frame 0–479,pass,,states.csv và check After: kiểm tính nhất quán nhãn mắt. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A3,g01-c3,frame 0–479,pass,,Ảnh frame 170 có tay che mắt trái; bản After ghi các điểm 14–21 là outside. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A4,g01-c3,frame 0–479,pass,,clips.csv ghi modality=synthetic_rgb.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A5,g01-c3,frame 0–479,pass,,states.csv và check After: mục cần review có lý do; xử lý pending cuối c1 theo video.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A6,g01-c3,"3 ảnh, 150 điểm",pass,,"XML After: một face box, 7 skeleton cùng group và 50 ID đúng cụm trên mỗi ảnh.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A7,g01-c3,"3 ảnh, 150 điểm",pass,,landmarks.csv và check After: kiểm tọa độ/cấu trúc. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A8,g01-c3,frame 0–479,pass,,clips.csv ghi permission_ref=perm-synth-0001; driver và face_uid đối chiếu từ XML/CSV After.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B1,g01-c3,frame 0–479,pass,,events.csv: yawn 282–311. Các biên nằm trong clip.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B2,g01-c3,frame 0–479,pass,,events.csv: yawn 282–311. Dùng ngưỡng 16/30 frame ở 30 fps; pending c1 xử lý riêng.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B3,g01-c3,frame 0–479,pass,,events.csv đối chiếu states.csv: yawn 282–311. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B4,g01-c3,frame 0–479,pass,,events.csv đối chiếu với check After và mẫu ứng viên trước/sau. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B5,g01-c3,frame 0–479,pass,,Check After không báo chồng lấn cùng loại; ZIP và XML After đã kiểm.,TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B6,g01-c3,frame 0–479,pass,,"events.csv và states.csv kiểm unknown, outside, partial. Video c1 xác nhận đoạn 468–479 bị cắt.",TV5,2026-12-07T21:17+07:00,68483fe04394
+B,B7,g01-c3,frame 0–479,pass,,"Đối chiếu events.csv, ZIP After và manifest; cùng guideline dms-lab-v1.1.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A6,g01-c3r,"1 ảnh, 50 điểm",pass,,"XML After: một face box, 7 skeleton cùng group và 50 ID đúng cụm trên mỗi ảnh.",TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A7,g01-c3r,"1 ảnh, 50 điểm",pass,,landmarks.csv và check After: kiểm tọa độ/cấu trúc. Chấp nhận nhãn After của nhóm theo giả định đã nêu trong ghi chú bàn giao.,TV5,2026-12-07T21:17+07:00,68483fe04394
+A,A8,g01-c3r,"1 ảnh, 50 điểm",pass,,clips.csv ghi permission_ref=lapa-licence-teaching; driver và face_uid đối chiếu từ XML/CSV After.,TV5,2026-12-07T21:17+07:00,68483fe04394
