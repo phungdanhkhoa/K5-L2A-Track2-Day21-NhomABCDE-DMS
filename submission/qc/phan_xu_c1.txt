@@ -1,0 +1,11 @@
+ĐO ĐỒNG THUẬN VÀ PHÂN XỬ c1 · NHÓM g01
+
+So sánh bản c1 trong After của TV1 với bản gán độc lập c1-r2 của TV4 bằng compare --intersect. Phạm vi gồm 480 frame video và 3 ảnh tổng hợp ở frame 24, 143, 292.
+
+- Trạng thái: 480/480 frame đồng thuận trên các trường được so sánh.
+- Sự kiện: 2/2 đoạn eyes_closed trùng chính xác cả hai đầu mút, tại frame 18–33 và 278–293. F1 = 1,00. Đoạn 468–479 được cả hai bản ghi pending ở cuối clip và được loại khỏi phép tính F1.
+- Landmark: 150/150 điểm cùng trạng thái hiển thị và trong dung sai tọa độ theo guideline. NME = 0,32% đường chéo face box tham chiếu.
+
+Phân xử: giữ bản After làm nhãn tham chiếu cho c1. Phép so sánh không tìm thấy bất đồng vượt dung sai. Đối với đoạn pending 468–479, đối chiếu video cho thấy mắt mở ở frame 467, nhắm ở frame 468 và vẫn nhắm ở frame cuối 479. Quyết định giữ pending đã được ghi trong review_log.csv.
+
+Các kết quả mô tả mức đồng thuận giữa TV1 và TV4 trên c1. Các mục landmark c2 đã được kiểm lại trên bản After cuối. Quyết định cho cả nhóm được ghi trong qc_summary.json.

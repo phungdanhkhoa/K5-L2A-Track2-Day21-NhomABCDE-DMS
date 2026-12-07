@@ -1,0 +1,22 @@
+layers:
+- name: A_state_frames
+  sample_n: 1432
+  confirmed_errors: 472
+  critical_unresolved: 0
+- name: A_landmark_points
+  sample_n: 600
+  confirmed_errors: 208
+  critical_unresolved: 0
+- name: B_events
+  sample_n: 4
+  confirmed_errors: 1
+  critical_unresolved: 0
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+- QC phạm vi lab. Chấp nhận nhãn After theo giả định của nhóm cho phần ngoài phép
+  kiểm, đối chiếu và mẫu đã xem.
+- Mẫu số theo tầng. Xem Ghi chú bàn giao TV5 về phép đếm và giới hạn.

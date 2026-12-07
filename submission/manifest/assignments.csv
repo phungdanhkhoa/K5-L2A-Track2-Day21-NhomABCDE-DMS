@@ -1,0 +1,5 @@
+group_id,clip_id,task_type,task_id,job_id,annotator_id,replica,manifest_version
+g01,g01-c2,state,,24,TV2,1,dms-lab-v1.1
+g01,g01-c2,landmark,,25,TV2,1,dms-lab-v1.1
+g01,g01-c3,state,,65,TV3,1,dms-lab-v1.1
+g01,g01-c3,landmark,,66,TV3,1,dms-lab-v1.1
